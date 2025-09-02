@@ -1,0 +1,43 @@
+/*
+  Basic styling for the Hello World assignment site. Feel free to modify
+  colors, fonts, and layouts to suit your preferences. All measurements
+  are relative to create a responsive layout that works on mobile and
+  desktop devices.
+*/
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+}
+
+header,
+footer {
+    background-color: #333;
+    color: #ffffff;
+    padding: 1rem;
+    text-align: center;
+}
+
+main {
+    padding: 1rem;
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 1rem auto;
+}
+
+a {
+    color: #007acc;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
